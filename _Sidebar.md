@@ -1,0 +1,10 @@
+[Abraxas guides](Home)
+
+- [Getting started](Getting-started)
+- [Queries and indexes](Queries-and-indexes)
+- [Object shapes and hydration](Object-shapes-and-hydration)
+- [Binary readers and codecs](Binary-readers-and-codecs)
+- [Performance and threading](Performance-and-threading)
+- [Maintenance and recovery](Maintenance-and-recovery)
+- [Open-source edition](Open-source-edition)
+- [Design and use cases](Design-and-use-cases)
